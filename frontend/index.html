@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проект онлайн — заметки</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>📝 Проект онлайн — заметки</h1>
+
+    <section id="auth-view">
+      <p id="auth-msg" class="msg"></p>
+      <form id="auth-form">
+        <input id="email" type="email" placeholder="Email" required>
+        <input id="password" type="password" placeholder="Пароль (мин. 6 символов)" required>
+        <div class="row">
+          <button type="submit" data-mode="login">Войти</button>
+          <button type="button" id="register-btn" class="secondary">Регистрация</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="notes-view" hidden>
+      <div class="row between">
+        <span>Вы вошли как <b id="who"></b></span>
+        <button id="logout" class="secondary">Выйти</button>
+      </div>
+      <form id="note-form">
+        <input id="title" placeholder="Заголовок" required>
+        <textarea id="text" placeholder="Текст заметки"></textarea>
+        <button type="submit">Добавить</button>
+      </form>
+      <p id="notes-msg" class="msg"></p>
+      <ul id="notes"></ul>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
